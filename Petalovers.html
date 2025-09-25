@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petalovers</title>
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Arial", sans-serif;
+        }
+
+        body {
+            background: #fff5fa;
+            color: #333;
+        }
+
+        /* Encabezado */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #ff4fa0;
+            padding: 15px 50px;
+            color: white;
+        }
+
+        header .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffe0f0;
+        }
+
+        /* Banner principal */
+        .banner {
+            text-align: center;
+            background: linear-gradient(135deg, #ff99c8, #ff4fa0);
+            color: white;
+            padding: 80px 20px;
+        }
+
+        .banner h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .banner p {
+            font-size: 20px;
+        }
+
+        /* Sección Ramos */
+        .ramos {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .ramos h2 {
+            font-size: 32px;
+            color: #ff4fa0;
+            margin-bottom: 30px;
+        }
+
+        .ramos-contenedor {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .ramo {
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.3s;
+            max-width: 250px;
+        }
+
+        /* Botón rosa */
+        .ramo .boton {
+            background: #ff4fa0;
+            border-radius: 20px;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .ramo .boton img {
+            width: 250px;   /* 👈 Imagen más grande */
+            height: 250px;
+            object-fit: contain; /* Mantiene proporción */
+        }
+
+        /* Efecto hover */
+        .ramo .boton:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .ramo p {
+            margin-top: 10px;
+            font-size: 18px;
+            color: #ff4fa0;
+            font-weight: bold;
+        }
+
+        /* Info oculta */
+        .info {
+            display: none;
+            margin-top: 10px;
+            font-size: 15px;
+            background: #ffe6f0;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            background: #ff4fa0;
+            color: white;
+            padding: 15px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+        <div class="logo">🌸 Petalovers</div>
+        <nav>
+            <a href="Petalovers.html">Inicio</a>
+            <a href="#">Ramos</a>
+            <a href="#">Eventos</a>
+            <a href="Contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- Banner principal -->
+    <section class="banner">
+        <h1>Especialistas en Ramos Hermosos</h1>
+        <p>Elige el ramo perfecto para cada ocasión.</p>
+    </section>
+
+    <!-- Sección Ramos -->
+    <section class="ramos">
+        <h2>Nuestros Ramos</h2>
+        <div class="ramos-contenedor">
+            <div class="ramo" onclick="mostrarInfo(this)">
+                <div class="boton">
+                    <img src="fotos/ramo1.png" alt="Ramo de Rosas">
+                </div>
+                <p>Rosas Rojas</p>
+                <div class="info">💐 Precio: $200 MXN<br>Contiene un ramo romántico de 12 rosas rojas.</div>
+            </div>
+
+            <div class="ramo" onclick="mostrarInfo(this)">
+                <div class="boton">
+                    <img src="fotos/ramo2.png" alt="Ramo de Tulipanes">
+                </div>
+                <p>Tulipanes</p>
+                <div class="info">🌷 Precio: $180 MXN<br>Contiene un ramo de tulipanes coloridos variados.</div>
+            </div>
+
+            <div class="ramo" onclick="mostrarInfo(this)">
+                <div class="boton">
+                    <img src="fotos/ramo3.png" alt="Ramo de Orquídeas">
+                </div>
+                <p>Orquídeas</p>
+                <div class="info">✨ Precio: $250 MXN<br>Elegante ramo de orquídeas blancas frescas.</div>
+            </div>
+
+            <!-- Nuevos Ramos -->
+            <div class="ramo" onclick="mostrarInfo(this)">
+                <div class="boton">
+                    <img src="fotos/ramo4.png" alt="Ramo de Gerberas Con Rosas">
+                </div>
+                <p>Gerberas</p>
+                <div class="info">🌼 Precio: $150 MXN<br>Ramo alegre con Gerberas Con Rosas.</div>
+            </div>
+
+            <div class="ramo" onclick="mostrarInfo(this)">
+                <div class="boton">
+                    <img src="fotos/ramo5.png" alt="Ramo de Girasoles">
+                </div>
+                <p>Girasoles</p>
+                <div class="info">🌻 Precio: $220 MXN<br>Ramo vibrante con 8 girasoles grandes y frescos.</div>
+            </div>
+
+            <div class="ramo" onclick="mostrarInfo(this)">
+                <div class="boton">
+                    <img src="fotos/ramo6.png" alt="Ramo de Girasoles Con Rosas">
+                </div>
+                <p>Girasoles Con Rosas</p>
+                <div class="info">🌸 Precio: $230 MXN<br>Elegante Ramo de Girasoles Con Rosas.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>© 2025 Petalovers - Hecho con amor a las flores 💖</p>
+    </footer>
+
+    <script>
+        // Función para mostrar la info debajo del ramo
+        function mostrarInfo(elemento) {
+            const info = elemento.querySelector(".info");
+            const visible = info.style.display === "block";
+
+            // Ocultar todas las demás infos
+            document.querySelectorAll(".info").forEach(i => i.style.display = "none");
+
+            // Mostrar solo la de este ramo si estaba oculta
+            if (!visible) {
+                info.style.display = "block";
+            }
+        }
+    </script>
+</body>
+</html>
